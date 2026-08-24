@@ -1,10 +1,7 @@
 MIT License
 
+Copyright (c) 2023 Computer vision developer
 Copyright (c) 2024 Jefferson David Kingston
-Copyright (c) 2023 Computer vision developer (original work)
-
-This project is a derivative of the MIT-licensed repository
-https://github.com/computervisioneng/sign-language-detector-python
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -23,3 +20,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This project is a derivative work of the MIT-licensed repository
+https://github.com/computervisioneng/sign-language-detector-python
