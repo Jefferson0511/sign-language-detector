@@ -1,0 +1,11 @@
+# Verified working on Python 3.11
+# scikit-learn is pinned because model.p is a pickled estimator; loading it
+# with a different minor version raises InconsistentVersionWarning and may fail.
+opencv-python==4.9.0.80
+mediapipe==0.10.10
+scikit-learn==1.2.2
+numpy==1.26.4
+
+# Browser demo (stream.py) only
+streamlit==1.33.0
+streamlit-webrtc==0.47.6
